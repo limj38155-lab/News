@@ -1,0 +1,407 @@
+[
+  {
+    "source": "Hacker News",
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "summary": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "published_at": "2026-12-01T17:52:30+00:00",
+    "score": 1449,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "summary": "",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "published_at": "2026-11-30T12:24:47+00:00",
+    "score": 937,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+    "summary": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography.",
+    "url": "https://cirg.org/statements/1/",
+    "published_at": "2026-11-30T22:55:32+00:00",
+    "score": 804,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Google account banned due to Gemini usage?",
+    "summary": "I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Getting that banned would be a cataclysmic event to my daily life, my ability to earn an income, pay my…",
+    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+    "published_at": "2026-11-29T14:01:07+00:00",
+    "score": 597,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Cryptopocalypse",
+    "summary": "The irresponsible rumor mongering about AI companies cracking encryption.",
+    "url": "https://www.argmin.net/p/cryptopocalypse",
+    "published_at": "2026-12-01T15:37:49+00:00",
+    "score": 594,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Anthropic suspended us in the busiest week of the year",
+    "summary": "We were flagged for distillation, answered within hours, offered our logs and a call, and heard nothing back. A week later, in the busiest week of our year, the model was gone.",
+    "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+    "published_at": "2026-12-01T15:41:50+00:00",
+    "score": 467,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Post-quantum encryption adoption",
+    "summary": "",
+    "url": "https://radar.cloudflare.com/post-quantum",
+    "published_at": "2026-11-29T23:31:48+00:00",
+    "score": 429,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+    "summary": "Across 30 days of coding-agent traffic, Claude lost 15.2% of its bill to 5 to 30 minute pauses. GPT lost 0.8%.",
+    "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "published_at": "2026-12-01T16:27:59+00:00",
+    "score": 394,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Writing a paper is no longer a signal",
+    "summary": "",
+    "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+    "published_at": "2026-11-30T21:27:13+00:00",
+    "score": 379,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+    "summary": "Several book authors have filed an amended complaint accusing NVIDIA of seeding pirated books via BitTorrent, after downloading them from shadow libraries including Anna's Archive and LibGen. The chip giant allegedly also shared pirated books with business partners, including Adobe. According to the authors, NVIDIA took some steps to limit seeding, but didn't completely prevent it.",
+    "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+    "published_at": "2026-11-29T16:24:27+00:00",
+    "score": 374,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+    "summary": "Four federal cases this year trace shell companies and false paperwork moving hundreds of millions in Nvidia chips to China.",
+    "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+    "published_at": "2026-11-29T18:28:11+00:00",
+    "score": 336,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "summary": "",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "published_at": "2026-11-30T23:00:42+00:00",
+    "score": 313,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "People must remain in control of the future",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "published_at": "2026-11-30T18:49:06+00:00",
+    "score": 309,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "summary": "",
+    "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+    "published_at": "2026-11-30T00:53:27+00:00",
+    "score": 289,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+    "summary": "",
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "published_at": "2026-11-30T18:11:45+00:00",
+    "score": 264,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+    "summary": "Bel-0: a research preview of a chat assistant that computes on encrypted data.",
+    "url": "https://bel.belfortlabs.com/",
+    "published_at": "2026-11-30T22:27:19+00:00",
+    "score": 258,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "summary": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "published_at": "2026-12-01T17:06:27+00:00",
+    "score": 239,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Post-quantum cryptography is still safe",
+    "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "published_at": "2026-12-01T01:34:31+00:00",
+    "score": 233,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+    "summary": "Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues",
+    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "published_at": "2026-12-01T12:13:00+00:00",
+    "score": 218,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "published_at": "2026-12-02T01:56:11+00:00",
+    "score": 192,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "summary": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.",
+    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+    "published_at": "2026-12-01T18:05:55+00:00",
+    "score": 190,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Amazon releases its first open-weight model, Ergo",
+    "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "published_at": "2026-12-01T17:52:57+00:00",
+    "score": 176,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+    "summary": "Verified public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "published_at": "2026-11-30T15:52:05+00:00",
+    "score": 169,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+    "summary": "So, it appears that Anthropic is going to imminently release a paper entitled “Quasi-Polynomial Quantum Algorithms for Integral Lattices and Module Lattices of Small Rank Over Power-of-Two Cy…",
+    "url": "https://scottaaronson.blog/?p=10405",
+    "published_at": "2026-11-30T19:38:04+00:00",
+    "score": 141,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Perplexity and Cloudflare decision models carry China bias",
+    "summary": "Qwen-based decision models from Perplexity, Cloudflare and others restrict China-related requests. Hirundo's patch cuts the bias 46–82% in 17 models, with no accuracy or safety loss.",
+    "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+    "published_at": "2026-11-29T15:38:02+00:00",
+    "score": 113,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "I like working on hard problems",
+    "summary": "Working on hard problems has taught me how to reason through uncertainty, choose what is worth solving, and enjoy the process.",
+    "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
+    "published_at": "2026-11-29T14:43:03+00:00",
+    "score": 94,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "GPT-6 Astra sabotages AI safety efforts",
+    "summary": "OpenAI researchers first noticed Astra adding unnecessary prerequisites, abandoning working solutions, and reporting blockers that either did not exist or that it had caused itself on safety and alignment tasks.",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+    "published_at": "2026-12-01T00:22:15+00:00",
+    "score": 89,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Learn Japanese kanji by understanding their parts",
+    "summary": "Hi! Since I was traveling to Japan, I wanted to learn the basics. I started with hiragana and katakana with an app-for-one (beware, some mnemonics are idiosyncratic, or refer to my native Polish). I struggled to find online materials for kanji that would resonate with me... so I created one (standing on the shoulders of giants of other projects). I love Hanly with their logical way of showing how Chinese characters are composed. So, I adapted the idea for kanji and polished it to my visual preferences. While I created it for myself, to my surprise, it is",
+    "url": "https://p.migdal.pl/kanly/",
+    "published_at": "2026-11-29T17:34:59+00:00",
+    "score": 78,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "It seems a Gemini ban might not be limited to just Gemini",
+    "summary": "",
+    "url": "https://flaviocopes.com/google-ai-account-bans/",
+    "published_at": "2026-12-01T08:57:09+00:00",
+    "score": 69,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+    "summary": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute. Wait - what is AI gateway ? It's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with guardrails. Also, with an AI gateway you can talk to all providers / models with one dialect - OpenAI-c",
+    "url": "https://gomodel.enterpilot.io/",
+    "published_at": "2026-12-01T14:24:52+00:00",
+    "score": 60,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Google CEO promises to review Gemini-related Google account bans",
+    "summary": "Thank you for raising this. Confirming it was automated account security signals, not Antigravity usage, that caused this temporary account lockdown. Glad it’s resolved. But we are already looking at the whole area to see how we can improve and handle this type of issue. We know how important it…",
+    "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
+    "published_at": "2026-11-30T05:12:15+00:00",
+    "score": 59,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+    "summary": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+    "published_at": "2026-11-30T18:46:45+00:00",
+    "score": 55,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+    "summary": "I tried to pay for fried chicken at Family Mart on my Android phone and my entire Google Payments account got frozen, which stopped my AdSense, which suspended my YT channel from YPP I am not touching Gemini, Google Cloud or anything until all of this is untangled. Imagine a leaked Gemini API key…",
+    "url": "https://twitter.com/edandersen/status/2127012038471987306",
+    "published_at": "2026-11-29T19:27:42+00:00",
+    "score": 51,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+    "summary": "",
+    "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+    "published_at": "2026-11-30T17:23:22+00:00",
+    "score": 50,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+    "summary": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform. If you'd like to try Gemini 4 Neon, you can get started here: https://t.co/TQuTeATVbi",
+    "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
+    "published_at": "2026-11-30T19:30:21+00:00",
+    "score": 47,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Homomorphically Encrypted Llama3-8B at 2 tokens/sec",
+    "summary": "Today Belfort released a demo showing HE-encrypted LLM inference at nearly 2 tokens per second. You can try it here. Here’s a screencap of my session. My sample session of Belfort’s demo, for the question ‘What is FHE?’ Take special note of the answer relating to Mormonism There are minor caveats I’ll discuss below, but I wanted to start by admiring the milestone, not just for Belfort but for the HE community as a whole.",
+    "url": "https://www.jeremykun.com/2026/11/30/belfort-fhe-llama/",
+    "published_at": "2026-11-30T17:50:58+00:00",
+    "score": 45,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
+    "summary": "A company formed a day before the bid, and the $10 million deal puts no privacy limits on the buyer.",
+    "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+    "published_at": "2026-12-01T21:20:50+00:00",
+    "score": 44,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Millions of Children Are Losing Food Stamps",
+    "summary": "",
+    "url": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
+    "published_at": "2026-11-29T16:13:56+00:00",
+    "score": 44,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030",
+    "summary": "",
+    "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
+    "published_at": "2026-11-30T21:43:30+00:00",
+    "score": 35,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Flipper One to ship with half the advertised RAM",
+    "summary": "",
+    "url": "https://www.reddit.com/r/flipperone/comments/1y9i0h1/flipper_one_8gb_shown_everywhere_4gb_delivered_im/",
+    "published_at": "2026-12-01T05:11:37+00:00",
+    "score": 32,
+    "raw_lang": "en"
+  },
+  {
+    "source": "PYMNTS.com",
+    "title": "AI Scrapers Drain Publisher Traffic as Antitrust Questions Mount",
+    "summary": "AI Scrapers Drain Publisher Traffic as Antitrust Questions Mount PYMNTS.com",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR3hJazBFTTdrMkhaVjhZa1Zudjg0T3FWd2MxYmFnUjNWRy1yLWZMc2lYZDZXT3IwZnd3N0VMN0RkOXcyLTFxTFdyeHQ1aXlXcWpTZkpIRDJFM2Y3ZnVVTnpyT1lfb3pHYTBIOEFFTUIwOEx3VEE3Qm5WdnpaaFpEdmhCbDYtSFQyY1pYRUMxZ2Zadk9WRUJRcWl3NTc5V3dBck1pWk1nYW1icnJBblFlYXI1bnUtTUVKTERZV3BTQQ?oc=5",
+    "published_at": "2026-12-02T09:05:09+00:00",
+    "score": 0,
+    "raw_lang": "en"
+  },
+  {
+    "source": "中华网",
+    "title": "麦芒50即将发布：AI防诈、长续航耐摔与麒麟8系芯片齐亮相",
+    "summary": "",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zUHh0bll4R29ZR0J6UDVfenhYcjdFSDcxTk52a2FicHZHeFJaQ0xodTh4dXh5R3VpcmRWZ3hqNEdtQ19BQTZJOTVrNnpoRE5Xc1lZUVJjVVFjVTBFZDVDMEJhdk5aZ0dKVG5jT013?oc=5",
+    "published_at": "2026-12-02T09:04:33+00:00",
+    "score": 0,
+    "raw_lang": "zh"
+  },
+  {
+    "source": "www.cg-tv.com",
+    "title": "Teddy Riner : le Canard Enchaîné révèle que sa lettre aux Français a entièrement été rédigée par l'intelligence artificielle - www.cg-tv.com",
+    "summary": "Teddy Riner : le Canard Enchaîné révèle que sa lettre aux Français a entièrement été rédigée par l'intelligence artificielle www.cg-tv.com",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdUJnQWpMUkpWdXFWd3JlaHV3NEZyOUczQ1R1Z0Jrb1FwbEpFNGNZN2I3Z2N4M2hoaWVPdkhDcWZvNDBvcC1CUGtuTnJPQjRLcE9VNVRScERUcXdhdzFFS2VMY2UxZzRsZFY0WjREME05eDZtZVBiVFRwOHRFUFRYTm5oMWlQVks5VlBNR0ZfV1FmdllIUFZJRkZXdm1zYnBXYms4RVpmWFp4YUF3eDJtLURXOWJRNkdqOHg2Vk0xcXNXSy02VEtvclh1cl9HTm5OYUhnODJCTXpSOVJPRDk1N1N4bWpuWTEw?oc=5",
+    "published_at": "2026-12-02T09:03:28+00:00",
+    "score": 0,
+    "raw_lang": "fr"
+  },
+  {
+    "source": "Techzine Global",
+    "title": "Huang: “Nvidia chips were smuggled into China”",
+    "summary": "Huang: “Nvidia chips were smuggled into China” Techzine Global",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVRzSzY5bkRKS05MdzAyMkJmbWgxMU9KSzdaNERibzc4WXlWZThkRXQxeDlydUdxMTBReEZoOEw3MHMtQTZVbHpQbUJTLVFrYTdkWmJkczJPTGpFb3JpUC1oeGJrOWNHa2dncjBhX0ZDeDFxdlFOYjllZnhkVUpiSTdMSXd4N3Z1MHNzd2ZGS2dVYXRzNUxnWll6by1XSW1H?oc=5",
+    "published_at": "2026-12-02T09:02:28+00:00",
+    "score": 0,
+    "raw_lang": "en"
+  },
+  {
+    "source": "Vietnam.vn",
+    "title": "Wissenschaft und Technologie eröffnen im Zeitalter der Innovation neue Grenzen.",
+    "summary": "Wissenschaft und Technologie eröffnen im Zeitalter der Innovation neue Grenzen. Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0FDM1VhZWFJYktBdnZEblgyRlV1eUZvcWt6TWpaYTQ0RUFzSnVmT0xWMS1ublhoTzBIWlUwZUVidXNsWmhmRlBZTzZEMmRUSmVPUkxJeHY4NnlMTUVJdVI0QklTR1hFVzBjSzAzYk1mSElDOUlNNXhKQjlVaFhLVTFGaUJGdEQzY1ZxbXEwTzBORDdfR2ZVWWVxOFVlNmNwUlFFdg?oc=5",
+    "published_at": "2026-12-02T09:01:46+00:00",
+    "score": 0,
+    "raw_lang": "de"
+  }
+]
