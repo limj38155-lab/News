@@ -72,15 +72,15 @@ jobs:
       # ─── 4. 检查数据是否合法（防止空数组把站点搞崩）───
       - name: Validate output
         run: |
-          COUNT=$(grep -c "    id: '" src/data/signals.ts || true)
-          ACOUNT=$(grep -c "    id: 'act-" src/data/companyActions.ts || true)
+          COUNT=$(grep -c "id: '" src/data/signals.ts 2>/dev/null || echo 0)
+          ACOUNT=$(grep -c "id: 'act-" src/data/companyActions.ts 2>/dev/null || echo 0)
           echo "信号：$COUNT 条 / 公司动态：$ACOUNT 条"
           if [ "$COUNT" -lt 5 ]; then
             echo "::error::信号条目过少（$COUNT），放弃提交"
             exit 1
           fi
           if [ "$ACOUNT" -lt 5 ]; then
-            echo "::warning::公司动态过少（$ACOUNT），本次不提交公司数据"
+            echo "::warning::公司动态过少（$ACOUNT），本次仅提交信号数据"
           fi
 
       # ─── 5. 提交 ───
@@ -88,7 +88,8 @@ jobs:
         run: |
           git config user.name  "signal-daily-bot"
           git config user.email "bot@signal-daily.local"
-          git add src/data/signals.ts src/data/companyActions.ts scripts/raw.json scripts/company_actions.json
+          # 只提交最终 TS 数据；scripts/*.json 是中间产物，已被 .gitignore 忽略
+          git add -f src/data/signals.ts src/data/companyActions.ts
           if git diff --staged --quiet; then
             echo "数据无变化，跳过提交"
           else
