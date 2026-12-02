@@ -43,3 +43,7 @@ screenshot-home.png
 screenshot-feed.png
 screenshot-business.png
 screenshot-ai.png
+
+# 截图（本地验证用，不进仓库）
+screenshot-*.png
+shot-*.png
