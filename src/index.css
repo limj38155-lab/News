@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light only;
+    --background: 24 8% 93%;
+    --foreground: 30 9% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 30 9% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 9% 11%;
+    --primary: 228 66% 23%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 86%;
+    --secondary-foreground: 30 9% 11%;
+    --muted: 24 7% 91%;
+    --muted-foreground: 0 0% 33%;
+    --accent: 0 0% 86%;
+    --accent-foreground: 228 66% 23%;
+    --destructive: 0 72% 44%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 24 7% 84%;
+    --input: 24 7% 82%;
+    --ring: 228 66% 23%;
+    --radius: 0.9rem;
+    --sidebar-background: 24 8% 93%;
+    --sidebar-foreground: 30 9% 11%;
+    --sidebar-primary: 228 66% 23%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 86%;
+    --sidebar-accent-foreground: 30 9% 11%;
+    --sidebar-border: 24 7% 84%;
+    --sidebar-ring: 228 66% 23%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Avenir Next", "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    text-rendering: optimizeLegibility;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #142161;
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: #142161;
+    color: #ffffff;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

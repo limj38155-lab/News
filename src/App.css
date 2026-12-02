@@ -1,0 +1,42 @@
+#root {
+  min-height: 100vh;
+}
+
+.signal-ticker {
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+
+.signal-ticker-track {
+  display: flex;
+  width: max-content;
+  animation: signal-marquee 42s linear infinite;
+}
+
+.signal-ticker:hover .signal-ticker-track {
+  animation-play-state: paused;
+}
+
+.map-geography {
+  fill: #d8d5d2;
+  stroke: #fbfaf8;
+  stroke-width: 0.45;
+  outline: none;
+  transition: fill 180ms ease;
+}
+
+.map-geography:hover {
+  fill: #cfcac6;
+}
+
+@keyframes signal-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signal-ticker-track {
+    animation: none;
+  }
+}
