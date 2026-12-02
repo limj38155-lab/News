@@ -56,26 +56,43 @@ jobs:
           python3 scripts/enrich.py \
             --limit ${{ github.event.inputs.limit || '40' }}
 
-      # ─── 3. 检查数据是否合法（防止空数组把站点搞崩）───
+      # ─── 3. 公司动态采集 + 翻译 ───
+      - name: Collect company moves
+        run: |
+          python3 scripts/collect_companies.py --days 14 --per-company 6
+
+      - name: Enrich company moves
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+          OPENAI_MODEL: ${{ secrets.OPENAI_MODEL }}
+        run: |
+          python3 scripts/enrich_companies.py
+
+      # ─── 4. 检查数据是否合法（防止空数组把站点搞崩）───
       - name: Validate output
         run: |
           COUNT=$(grep -c "    id: '" src/data/signals.ts || true)
-          echo "生成条目数：$COUNT"
+          ACOUNT=$(grep -c "    id: 'act-" src/data/companyActions.ts || true)
+          echo "信号：$COUNT 条 / 公司动态：$ACOUNT 条"
           if [ "$COUNT" -lt 5 ]; then
-            echo "::error::条目数过少（$COUNT），放弃提交"
+            echo "::error::信号条目过少（$COUNT），放弃提交"
             exit 1
           fi
+          if [ "$ACOUNT" -lt 5 ]; then
+            echo "::warning::公司动态过少（$ACOUNT），本次不提交公司数据"
+          fi
 
-      # ─── 4. 提交 ───
+      # ─── 5. 提交 ───
       - name: Commit changes
         run: |
           git config user.name  "signal-daily-bot"
           git config user.email "bot@signal-daily.local"
-          git add src/data/signals.ts scripts/raw.json
+          git add src/data/signals.ts src/data/companyActions.ts scripts/raw.json scripts/company_actions.json
           if git diff --staged --quiet; then
             echo "数据无变化，跳过提交"
           else
-            git commit -m "chore(data): 自动更新信号 $(date -u +'%Y-%m-%d')"
+            git commit -m "chore(data): 自动更新信号与公司动态 $(date -u +'%Y-%m-%d')"
             git push
           fi
 

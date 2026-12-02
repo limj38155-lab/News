@@ -1,6 +1,8 @@
 import { Suspense, lazy, useEffect, useMemo, useState } from 'react'
+import { Link } from 'react-router'
 import {
   ArrowUpRight,
+  Building2,
   Download,
   Filter,
   Flame,
@@ -196,7 +198,7 @@ export default function Home() {
 
       <header className="sticky top-0 z-40 border-b border-[#d8d4d0]/80 bg-[#f0eeed]/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-[1440px] flex-col gap-3 px-4 py-4 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
-          <a href="#top" className="flex items-center gap-3" aria-label="回到顶部">
+          <Link to="/" className="flex items-center gap-3" aria-label="回到顶部">
             <span className="relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-full bg-[#142161] text-white">
               <span className="absolute h-6 w-6 rounded-full border border-white/45" />
               <span className="absolute h-3.5 w-3.5 rounded-full border border-white/65" />
@@ -206,14 +208,13 @@ export default function Home() {
               <span className="block font-display text-xl font-medium tracking-[-0.02em]">Signal Daily</span>
               <span className="block text-xs uppercase tracking-[0.26em] text-[#66615d]">信息差雷达</span>
             </span>
-          </a>
+          </Link>
 
           <nav className="flex flex-wrap items-center gap-2" aria-label="页面导航">
             {[
               ['#today', '今日速览'],
               ['#map', '全球动态'],
               ['#signals', '分类信号'],
-              ['#workflow', '数据维护'],
             ].map(([href, label]) => (
               <a
                 key={href}
@@ -223,6 +224,13 @@ export default function Home() {
                 {label}
               </a>
             ))}
+            <Link
+              to="/companies"
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-[#142161]/25 bg-white px-4 text-sm font-medium text-[#142161] transition-colors hover:bg-[#142161] hover:text-white"
+            >
+              <Building2 className="h-4 w-4" />
+              公司档案
+            </Link>
           </nav>
 
           <div className="flex items-center gap-2">
